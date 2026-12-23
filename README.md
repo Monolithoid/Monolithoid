@@ -29,6 +29,16 @@ Welcome to my GitHub profile! I develop projects involving artificial intelligen
 | <a href="https://github.com/Monolithoid/myCoopHub"><img src="https://raw.githubusercontent.com/Monolithoid/myCoopHub/HEAD/docs/images/myCoopHub-social-preview.jpg" alt="Banner for myCoopHub" width="200"></a> | **[myCoopHub](https://github.com/Monolithoid/myCoopHub)**<br>Manage co-op game servers on Coolify through a web interface and Discord automation. Built with JavaScript. |
 | <a href="https://github.com/Monolithoid/steamcmd-servers"><img src="https://raw.githubusercontent.com/Monolithoid/steamcmd-servers/HEAD/assets/steamcmd-servers-social.jpg" alt="Banner for steamcmd-servers" width="200"></a> | **[steamcmd-servers](https://github.com/Monolithoid/steamcmd-servers)**<br>A foundation for dedicated servers using SteamCMD, with or without Wine. Built with Shell. |
 
+### Sport & daily life
+
+| Preview | Project |
+| :---: | :--- |
+| <a href="https://github.com/Monolithoid/dart-scorer"><img src="https://raw.githubusercontent.com/Monolithoid/dart-scorer/HEAD/web/public/favicon.svg" alt="Icon for dart-scorer" width="80"></a> | **[dart-scorer](https://github.com/Monolithoid/dart-scorer)**<br>Score steel-tip darts from a single webcam; automatic dart detection is still experimental. Built with Python. |
+| <a href="https://github.com/Monolithoid/workout-planner"><img src="https://raw.githubusercontent.com/Monolithoid/workout-planner/HEAD/apps/web/public/logo.png" alt="Icon for workout-planner" width="80"></a> | **[workout-planner](https://github.com/Monolithoid/workout-planner)**<br>Compose strength workouts on a website and run them live from a Garmin watch. Work in progress. |
+| <a href="https://github.com/Monolithoid/diet-tracker"><img src="https://raw.githubusercontent.com/Monolithoid/diet-tracker/HEAD/apps/web/public/logo.png" alt="Icon for diet-tracker" width="80"></a> | **[diet-tracker](https://github.com/Monolithoid/diet-tracker)**<br>Compose meals from what is in stock and a points budget, and get the matching shopping list. |
+| Incyclist | **[IncyclistServer](https://github.com/Monolithoid/IncyclistServer)**<br>A self-hosted route server for Incyclist, fed with favourite rides from Garmin Connect. Built with Python. |
+| <a href="https://github.com/Monolithoid/personal-finance"><img src="https://raw.githubusercontent.com/Monolithoid/personal-finance/HEAD/src/personal_finance/web/static/favicon.svg" alt="Icon for personal-finance" width="80"></a> | **[personal-finance](https://github.com/Monolithoid/personal-finance)**<br>Follow personal accounts, keep the books and prepare the yearly tax return. Built with Python. |
+
 ### Web & media
 
 | Preview | Project |

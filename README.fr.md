@@ -29,6 +29,16 @@ Bienvenue sur mon profil GitHub ! Je développe des projets autour de l’intell
 | <a href="https://github.com/Monolithoid/myCoopHub"><img src="https://raw.githubusercontent.com/Monolithoid/myCoopHub/HEAD/docs/images/myCoopHub-social-preview.jpg" alt="Bannière de myCoopHub" width="200"></a> | **[myCoopHub](https://github.com/Monolithoid/myCoopHub)**<br>Gestion de serveurs de jeux coopératifs sur Coolify via une interface web et des automatisations Discord, en JavaScript. |
 | <a href="https://github.com/Monolithoid/steamcmd-servers"><img src="https://raw.githubusercontent.com/Monolithoid/steamcmd-servers/HEAD/assets/steamcmd-servers-social.jpg" alt="Bannière de steamcmd-servers" width="200"></a> | **[steamcmd-servers](https://github.com/Monolithoid/steamcmd-servers)**<br>Une base de serveurs dédiés utilisant SteamCMD, avec ou sans Wine, en Shell. |
 
+### Sport & vie quotidienne
+
+| Aperçu | Projet |
+| :---: | :--- |
+| <a href="https://github.com/Monolithoid/dart-scorer"><img src="https://raw.githubusercontent.com/Monolithoid/dart-scorer/HEAD/web/public/favicon.svg" alt="Icône de dart-scorer" width="80"></a> | **[dart-scorer](https://github.com/Monolithoid/dart-scorer)**<br>Comptage des points aux fléchettes pointe acier avec une seule webcam ; la détection automatique reste expérimentale. Projet en Python. |
+| <a href="https://github.com/Monolithoid/workout-planner"><img src="https://raw.githubusercontent.com/Monolithoid/workout-planner/HEAD/apps/web/public/logo.png" alt="Icône de workout-planner" width="80"></a> | **[workout-planner](https://github.com/Monolithoid/workout-planner)**<br>Composition de séances de musculation sur le web et suivi en direct depuis une montre Garmin. En cours de développement. |
+| <a href="https://github.com/Monolithoid/diet-tracker"><img src="https://raw.githubusercontent.com/Monolithoid/diet-tracker/HEAD/apps/web/public/logo.png" alt="Icône de diet-tracker" width="80"></a> | **[diet-tracker](https://github.com/Monolithoid/diet-tracker)**<br>Composition de repas selon le stock et un budget de points, avec la liste de courses correspondante. |
+| Incyclist | **[IncyclistServer](https://github.com/Monolithoid/IncyclistServer)**<br>Serveur d’itinéraires auto-hébergé pour Incyclist, alimenté par les sorties favorites de Garmin Connect. Projet en Python. |
+| <a href="https://github.com/Monolithoid/personal-finance"><img src="https://raw.githubusercontent.com/Monolithoid/personal-finance/HEAD/src/personal_finance/web/static/favicon.svg" alt="Icône de personal-finance" width="80"></a> | **[personal-finance](https://github.com/Monolithoid/personal-finance)**<br>Suivi des comptes personnels, comptabilité et préparation de la déclaration d’impôts. Projet en Python. |
+
 ### Web & médias
 
 | Aperçu | Projet |
